@@ -12,7 +12,6 @@ title: "정동진"
 
 ---
 
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/937d9652-2dc0-40f7-9a48-de3a53b722ca" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/c572e92e-0577-4863-9a29-79ad3c869355" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/9784f0de-b4e4-47e9-80d1-4fe90d6d46c8" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/8e44a57b-434e-4120-bdcc-474583f2ea36" />
