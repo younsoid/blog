@@ -1,5 +1,5 @@
 ---
-date : 2026-11-31
+date: 2026-11-31
 tags: ['2026-11']
 categories: ['여행']
 bookHidden: true
