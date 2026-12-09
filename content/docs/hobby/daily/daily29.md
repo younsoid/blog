@@ -15,7 +15,7 @@ title: "살아나가기"
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/8cacee29-cc84-4c48-b446-719206a1be97" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/30894d11-b7a7-43ec-b9ff-04ecc9486c72" />
 
-목요일엔 퇴근하고 애슐리 새우볶음밥을 사먹었다. 더커뮤니티가 너무 재밌어서 보는 시간이 너무 행복하다 ㅎㅎ
+목요일엔 퇴근하고 새우튀김덮밥을 사먹었다. 더커뮤니티가 너무 재밌어서 보는 시간이 너무 행복하다 ㅎㅎ
 
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/206fdfaf-ef00-4921-9086-42dfb8ffc4e0" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/971a0d22-32e3-4832-81cc-6f3098c762ea" />
