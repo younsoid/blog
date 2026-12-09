@@ -3,10 +3,10 @@ date : 2026-12-06
 tags: ['2026-12']
 categories: ['여행']
 bookHidden: true
-title: "엄마랑 주말 일산"
+title: "주말 일산"
 ---
 
-# 엄마랑 주말 일산
+# 주말 일산
 
 #2026-12-06
 
