@@ -39,6 +39,8 @@ index: 2
 
 덴마크의 철학자 쇠렌 키르케고르Soren Kierkegaard는 이렇게 말했다. "삶은 오직 뒤돌아보아야 이해되지만, 앞으로 나아가며 살아야 한다." 先見力은 이 역설을 자각하는 능력이다. 앞으로 걸어가면서도, 지금 이 걸음이 훗날 돌아볼 과거가 되리라는 사실을 동시에 아는 일이다. 따라서 "시간의 흐름을 인식하라."라는 말은 인간으로 산다는 것의 본질, 즉 시간의 강 위를 건너며 자신을 인식하는 존재로 살아가라는 의미가 된다.
 
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/4eb363f5-192c-41f4-bf9a-4f311a86bea4" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/4d4e3759-e30b-41aa-b299-68569fd51405" />
 
 ###
 
@@ -47,6 +49,5 @@ index: 2
 책 옥스브리지의 철학 수업
 
 
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/4eb363f5-192c-41f4-bf9a-4f311a86bea4" />
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/4d4e3759-e30b-41aa-b299-68569fd51405" />
+
 
