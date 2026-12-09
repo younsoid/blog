@@ -18,4 +18,3 @@ index: 1
 <img width="1177" height="1194" alt="image" src="https://github.com/user-attachments/assets/1db9b5fc-86fc-47c1-8bc9-330877fc4969" />
 <img width="1179" height="1327" alt="image" src="https://github.com/user-attachments/assets/886fe563-0377-45f5-b88d-d9e1160439a6" />
 <img width="1178" height="1155" alt="image" src="https://github.com/user-attachments/assets/e02cc704-4ba8-4616-b938-ae3f4b34b34d" />
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/d962f12d-b509-40ea-8ede-c9849203a04d" />
