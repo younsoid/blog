@@ -51,3 +51,6 @@ fMRI 스캐너는 사람의 뇌 활동을 기록한다. 인공지능 모델은 �
 #출처
 
 책 스켑틱 48호
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/7c6aeb70-cd90-4738-9903-103a0c2983f7" />
+
