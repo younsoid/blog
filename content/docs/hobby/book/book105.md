@@ -48,9 +48,12 @@ fMRI 스캐너는 사람의 뇌 활동을 기록한다. 인공지능 모델은 �
 
 인간의의식측면에서 100%인건 어떻게 알까? 구현된것이 생각해볼수있는 가능한 모든 측면에서 100% 이면 인간의식측면에서 차이가 안느껴진다고 모두가 생각할것이다. 그러면 인간의의식측면에서 100%를 채운것이다. 인간의 의식을 넘어서 궁극에 닿을 방법(논리 등)이 아니라고 알려주는 지표가 있지 않다면말이다. 
 
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/7c6aeb70-cd90-4738-9903-103a0c2983f7" />
+
+###
+
 #출처
 
 책 스켑틱 48호
 
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/7c6aeb70-cd90-4738-9903-103a0c2983f7" />
 
