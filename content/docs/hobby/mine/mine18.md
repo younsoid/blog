@@ -51,7 +51,8 @@ index: 1
 
 네네. 내가 생각해도 맛있을거 같은 거는 저걸로 대체를 하면 좋겠지, 이런걸 생각하도록 하겠습니다. 
 
-<img width="1662" height="1534" alt="image" src="https://github.com/user-attachments/assets/feb538f9-18dc-43a8-95f1-685c2ccef069" />
+<img width="1668" height="1548" alt="image" src="https://github.com/user-attachments/assets/5ea479d7-b542-41f8-8d48-d50aa3e8eff9" />
+<img width="1662" height="1526" alt="image" src="https://github.com/user-attachments/assets/f5cb5e3b-8440-4a3e-95b0-474cae75e5af" />
 
 ###
 
