@@ -3,11 +3,11 @@ date : 2026-12-22
 tags: ['2026-12']
 categories: ['일상']
 bookHidden: true
-title: "평화"
+title: "다시 평화"
 index: 1
 ---
 
-# 평화
+# 다시 평화
 
 #2026-12-22
 
