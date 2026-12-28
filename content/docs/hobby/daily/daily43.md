@@ -3,17 +3,17 @@ date : 2026-12-27
 tags: ['2026-12']
 categories: ['일상']
 bookHidden: true
-title: "나만의 연말"
+title: "연말"
 index: 1
 ---
 
-# 나만의 연말
+# 연말
 
 #2026-12-27
 
 ---
 
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/f10e1fbb-3fb9-4aef-8ff4-9b0d8c28434e" />
+<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/d07a9957-96d9-4380-b8d8-4b899ac0fc72" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/c361ddc2-cdbf-4a0a-a362-f403f9975fe8" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/dfe1238a-4dc8-4b61-a683-18bd908a768b" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/f9ef3e18-08f5-462e-ac92-7aaf593eb780" />
