@@ -1,7 +1,7 @@
 ---
 date : 2026-04-06
 tags: ['2026-04']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "취업후 소소한 일상"
 ---
