@@ -1,7 +1,7 @@
 ---
 date : 2026-11-15
 tags: ['2026-11']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "가을과 겨울 사이"
 index: 1
