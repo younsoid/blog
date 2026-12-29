@@ -1,7 +1,7 @@
 ---
 date : 2026-10-18
 tags: ['2026-10']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "살아나가기"
 ---
