@@ -1,7 +1,7 @@
 ---
 date : 2026-03-12
 tags: ['2026-03']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "취준하고 면접보러다니는 일상"
 ---
