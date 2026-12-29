@@ -1,7 +1,7 @@
 ---
 date : 2026-12-29
 tags: ['2026-12']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "먹고일하고사랑하라"
 index: 1
