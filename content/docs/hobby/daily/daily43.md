@@ -1,7 +1,7 @@
 ---
 date : 2026-12-08
 tags: ['2026-12']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "12월이라는것"
 index: 1
