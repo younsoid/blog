@@ -1,7 +1,7 @@
 ---
 date : 2026-08-24
 tags: ['2026-08']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "스타필드"
 ---
