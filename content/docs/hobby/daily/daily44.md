@@ -28,15 +28,19 @@ index: 1
 
 미도리에서 예쁜 잉크펜을 하나 사고 2027 몬스터씰이 넘 예뻐서 스티커도 하나 샀다.
 
-마지막 도시락통은 아직 사진 않았는데, 페일올리브 딥크림슨 색 둘다 예뻐서 뭘 살지 아직 고민 중이다. 
+마지막 도시락통은 아직 사진 않았는데, 페일올리브 딥크림슨 색 둘다 예뻐서 뭘 살지 아직 고민 중이다..!
 
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/0669ace5-9edf-4064-b029-0bfd255942bd" />
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/61f0038f-37f9-449d-a26f-dafd4fd2a452" />
+
+눈을 헤치고 출근 후... 앞머리랑 낮가리는중 
+
+그치만 새 눈썹도 앞머리도 점점 맘에 들고있다. ㅎㅎ 시도하고 결과를 보는것이 좋다.
+
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/b07a93ca-a82a-4391-bd23-b0e1a8983047" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/81ffeaea-bba2-4151-8622-62adb1f41a3e" />
 
-어제는 제시간에 퇴근한담에 집가서 밥먹고 에그타르트에 화이트와인도 마시고 기분좋게 잤다.
-
+평화롭게 제시간에 퇴근한담에 집가서 밥먹고 에그타르트에 화이트와인도 마시고 기분좋게 잤다.
 
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/0dda3786-8de3-4b85-a5a1-72d6d5fbb358" />
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/8de47ebc-3c09-4a12-a9b5-ad629ed23517" />
