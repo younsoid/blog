@@ -1,7 +1,7 @@
 ---
 date : 2026-08-15
 tags: ['2026-08']
-categories: ['생각']
+categories: ['2026']
 bookHidden: true
 title: "피겜"
 ---
