@@ -1,7 +1,7 @@
 ---
 date : 2026-02-20
 tags: ['2026-02']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "졸업식 !!"
 ---
