@@ -3,11 +3,11 @@ date : 2026-12-28
 tags: ['2026-12']
 categories: ['일상']
 bookHidden: true
-title: "연말일상"
+title: "포근한 연말일상"
 index: 1
 ---
 
-# 연말일상
+# 포근한 연말일상
 
 #2026-12-28
 
