@@ -1,7 +1,7 @@
 ---
 date : 2026-12-07
 tags: ['2026-12']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "겨울"
 index: 1
