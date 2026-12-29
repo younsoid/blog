@@ -1,7 +1,7 @@
 ---
 date : 2026-10-15
 tags: ['2026-10']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "이번주"
 ---
