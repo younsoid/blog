@@ -1,7 +1,7 @@
 ---
 date : 2026-08-23
 tags: ['2026-08']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "파주 헤이리마을"
 ---
