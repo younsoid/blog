@@ -34,13 +34,12 @@ index: 1
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/61f0038f-37f9-449d-a26f-dafd4fd2a452" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/b07a93ca-a82a-4391-bd23-b0e1a8983047" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/81ffeaea-bba2-4151-8622-62adb1f41a3e" />
-<img width="1177" height="1053" alt="image" src="https://github.com/user-attachments/assets/64ba3918-99a1-4339-80a1-02c627e8c37a" />
-<img width="1178" height="1083" alt="image" src="https://github.com/user-attachments/assets/02a9853c-edde-454e-813f-181d9bae1b0b" />
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/0dda3786-8de3-4b85-a5a1-72d6d5fbb358" />
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/8de47ebc-3c09-4a12-a9b5-ad629ed23517" />
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/6486940e-8e0c-4767-a2d6-d31b5ab50e79" />
 
 어제는 제시간에 퇴근한담에 집가서 밥먹고 에그타르트에 화이트와인도 마시고 기분좋게 잤다.
+
+
+<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/0dda3786-8de3-4b85-a5a1-72d6d5fbb358" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/8de47ebc-3c09-4a12-a9b5-ad629ed23517" />
 
 오늘은 새로산 무탠다드 도시락통에 도시락을 싸와서 먹었고 연구가 산으로 가고있었는데 엎고 다시 만들었다. (충주맨의 말을 빌리면 무소의 뿔처럼 뚜벅뚜벅 엎었다..)
 
