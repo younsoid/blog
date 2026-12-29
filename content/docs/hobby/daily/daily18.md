@@ -1,7 +1,7 @@
 ---
 date : 2026-09-29
 tags: ['2026-09']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "먹고쉬는 연휴일상"
 ---
