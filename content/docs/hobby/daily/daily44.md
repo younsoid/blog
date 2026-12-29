@@ -1,7 +1,7 @@
 ---
 date : 2026-12-26
 tags: ['2026-12']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "포근한 연말"
 index: 1
