@@ -1,7 +1,7 @@
 ---
 date : 2026-07-13
 tags: ['2026-07']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "잠깐 대구"
 ---
