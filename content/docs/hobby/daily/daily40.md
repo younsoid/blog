@@ -1,7 +1,7 @@
 ---
 date : 2026-12-15
 tags: ['2026-12']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "그냥지나가는날들"
 index: 1
