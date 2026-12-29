@@ -1,5 +1,5 @@
 ---
-date : 2026-12-28
+date : 2026-12-26
 tags: ['2026-12']
 categories: ['일상']
 bookHidden: true
@@ -9,7 +9,7 @@ index: 1
 
 # 포근한 연말
 
-#2026-12-28
+#2026-12-26
 
 ---
 
@@ -30,26 +30,4 @@ index: 1
 
 마지막 도시락통은 아직 사진 않았는데, 페일올리브 딥크림슨 색 둘다 예뻐서 뭘 살지 아직 고민 중이다..!
 
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/0669ace5-9edf-4064-b029-0bfd255942bd" />
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/61f0038f-37f9-449d-a26f-dafd4fd2a452" />
 
-눈을 헤치고 출근 후... 앞머리랑 낮가리는중 
-
-그치만 새 눈썹도 앞머리도 점점 맘에 들고있다. ㅎㅎ 시도하고 결과를 보는것이 좋다.
-
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/b07a93ca-a82a-4391-bd23-b0e1a8983047" />
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/81ffeaea-bba2-4151-8622-62adb1f41a3e" />
-
-평화롭게 제시간에 퇴근한담에 집가서 밥먹고 에그타르트에 화이트와인도 마시고 기분좋게 잤다.
-
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/0dda3786-8de3-4b85-a5a1-72d6d5fbb358" />
-
-오늘은 새로산 무탠다드 도시락통에 도시락을 싸와서 먹었고 연구가 산으로 가고있었는데 엎고 다시 만들었다. (충주맨의 말을 빌리면 무소의 뿔처럼 뚜벅뚜벅 엎었다..)
-
-이번주안에 작성해놓은 논문을 검토하고 다음주중에 피규어를 만들면 될것같다. 
-
-오늘은 조금 쉬다가 논문 보고싶으면 보고 할것이다. 저녁에는 샐러드를 먹고 마지막 남은 에그타르트를 먹을것이다. 와인은 마시지 않을 것이다.
-
-내일의 좋은점은 새로산 미도리 펜이랑 스티커를 개시할수있다는 것이다. 그리고 새로산 볼캡이 도착할수도 있다는 것이다. 
-
-안좋은점은 점심을 나가서먹는다는것이다. 저녁에 맛있는거 먹는게 요즘 낙인데 오늘내일 이틀이나 못하게되는것이지만... 그래도 건강하게 잘 견뎌낼수있지않을까? 생각을 하고있다. 
