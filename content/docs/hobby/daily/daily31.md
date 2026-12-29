@@ -1,7 +1,7 @@
 ---
 date : 2026-10-25
 tags: ['2026-10']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "지나가는중"
 index: 1
