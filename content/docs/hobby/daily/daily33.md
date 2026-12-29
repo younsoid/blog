@@ -1,7 +1,7 @@
 ---
 date : 2026-11-01
 tags: ['2026-11']
-categories: ['일상']
+categories: ['2026']
 bookHidden: true
 title: "지나고나면다색채일뿐"
 index: 1
