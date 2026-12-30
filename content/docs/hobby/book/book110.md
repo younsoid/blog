@@ -3,11 +3,11 @@ date : 2026-12-28
 tags: ['2026-12']
 categories: ['생각']
 bookHidden: true
-title: "최근에 독서를 하면서 든 생각"
+title: "나만의독서"
 index: 1
 ---
 
-# 최근에 독서를 하면서 든 생각
+# 나만의독서
 
 #2026-12-28
 
