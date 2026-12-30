@@ -5,6 +5,7 @@ categories: ['2026']
 bookHidden: true
 title: "다시 평화"
 index: 1
+pageHidden: true
 ---
 
 # 다시 평화
