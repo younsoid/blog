@@ -12,7 +12,6 @@ title: "주말 일산"
 
 ---
 
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/0d774c22-6347-4c27-bfc7-150060e7d1a5" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/6883328e-f35f-4498-9dfb-419f06b9c6ca" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/d228edb8-2280-4ac6-9e95-13948757cbb0" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/f2d6cdcf-5ba2-4f1b-81dc-f8aa880401b7" />
