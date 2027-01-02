@@ -4,6 +4,7 @@ tags: ['2026-09']
 categories: ['2026']
 bookHidden: true
 title: "주말"
+pageHidden: true
 ---
 
 # 주말
