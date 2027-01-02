@@ -22,4 +22,4 @@ index: 1
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/10bc037e-45ae-4307-8ae6-8413db747ef0" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/d603e1e9-dfb1-43a1-9990-a2e0e210b7e4" />
 
-에 파묻혀 보낸 하루
+에 파묻혀 보낸 하루 ㅎㅎ
