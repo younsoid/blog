@@ -5,6 +5,7 @@ categories: ['2026']
 bookHidden: true
 title: "지나가는중"
 index: 1
+pageHidden: true
 ---
 
 # 지나가는중
