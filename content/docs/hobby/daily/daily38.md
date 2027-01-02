@@ -17,7 +17,6 @@ index: 1
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/41bb4947-bac2-4f78-be02-4c7979d188c6" />
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/c0dc7afa-f067-4a26-97fe-22ff4e77c275" />
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/4780a10b-feeb-47e8-825b-45775bc9a376" />
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/c0f3bbc0-48a3-49ca-a613-46d6873516dd" />
 
 연구 때문에 정신없는 요즘..
 
