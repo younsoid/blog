@@ -13,7 +13,7 @@ index: 1
 
 ---
 
-<img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/205825da-1fc8-47d7-8c21-7d6641d9bddf" />
+
 <img width="1280" height="1706" alt="image" src="https://github.com/user-attachments/assets/d1daa11a-0a53-4afb-b596-e21832874030" />
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/708ca63f-7afe-47b6-98cc-7881c4999980" />
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/ae4aecaf-d237-49dd-9715-1be014607a6a" />
