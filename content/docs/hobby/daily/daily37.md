@@ -5,6 +5,7 @@ categories: ['2026']
 bookHidden: true
 title: "휴식"
 index: 1
+pageHidden: true
 ---
 
 # 휴식
